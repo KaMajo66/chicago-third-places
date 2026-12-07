@@ -6,3 +6,4 @@ Use the existing `chicago-third-places` repository (or create it if not yet crea
 
 ## Test
 Search Evanston, filter Suburbs only and Metra or Pace, switch to a date, check favorites and add/export a personal place. The app is independent and not affiliated with transit operators.
+Regional Edition 2.0 — December 2026.
